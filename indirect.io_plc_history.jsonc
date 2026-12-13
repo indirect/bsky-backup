@@ -83,3 +83,26 @@
     "atproto": "did:key:zQ3shuSBuXn9G8E7fztipxDh149ZNQTq2ZDAqHpJoPqK6NkyJ"
   }
 }
+{
+  "alsoKnownAs": [
+    "at://indirect.io"
+  ],
+  "prev": "bafyreif46inpwzi23aw46smjzap45vsyij3o3aigq7kipoaqztiilya75q",
+  "rotationKeys": [
+    "did:key:zQ3shWBWsSPjaaJHo6fWLdrqLfNfSnd61HeWW2Cn1bFKgxZdB",
+    "did:key:zQ3shhCGUqDKjStzuDxPkTxN6ujddP4RkEKJJouJGRRkaLGbg",
+    "did:key:zQ3shpKnbdPx3g3CmPf5cRVTPe1HtSwVn5ish3wSnDPQCbLJK"
+  ],
+  "services": {
+    "atproto_pds": {
+      "endpoint": "https://porcini.us-east.host.bsky.network",
+      "type": "AtprotoPersonalDataServer"
+    }
+  },
+  "sig": "u8HjvFWJVmjLRValOpyzsGgLoR_SL0Gc_rQVXYm--JIoSg770EiQ49LAhSZji2EUgdy1wQwVi7qKhsOl2o_kFg",
+  "type": "plc_operation",
+  "verificationMethods": {
+    "atproto": "did:key:zQ3shuSBuXn9G8E7fztipxDh149ZNQTq2ZDAqHpJoPqK6NkyJ",
+    "atproto_kem": "did:key:zDnaegjZ9VUKH8nMa8w3ZytD6s1QrT2XYosYrNk2rUhkfaibz"
+  }
+}
